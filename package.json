@@ -1,0 +1,20 @@
+{
+  "name": "ref-articles-api",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/paq1/ref-articles-api#readme",
+  "bugs": {
+    "url": "https://github.com/paq1/ref-articles-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paq1/ref-articles-api.git"
+  },
+  "license": "ISC",
+  "author": "paq1",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
